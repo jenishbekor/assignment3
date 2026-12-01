@@ -1,6 +1,8 @@
 
 # Project Title: Hangman Game
 
+![This is a game](images/hangman.png)
+
 ## Prepared by: Student Name Surname, group
 
 ### Presentation
