@@ -1,0 +1,11 @@
+Sample test:
+
+input-1:
+5
+4 5 3 5 3
+
+output-1:
+Sum = 34
+
+Input-2:
+
